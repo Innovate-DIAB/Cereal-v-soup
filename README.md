@@ -2,7 +2,7 @@
 
 A courtroom page that tries to settle the question once and for all: is cereal soup? Built for Hack Club with plain HTML and CSS. No JavaScript.
 
-Live site: https://adityajaindxb.github.io/Cereal-v-soup/
+Live site: (https://innovatediab-gallery.dino.icu/Cereal-v-soup/)
 
 ## What's on the page
 
